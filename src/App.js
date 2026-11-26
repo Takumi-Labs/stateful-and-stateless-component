@@ -4,8 +4,8 @@ import Stateless from "./components/Stateless";
 function App() {
   return (
     <>
-      <Stateful />
       <Stateless />
+      <Stateful />
     </>
   );
 }
