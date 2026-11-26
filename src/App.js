@@ -14,8 +14,8 @@ function App() {
     <>
       <Stateless />
       <Stateful message={greet + "Welcome to my App"} />
-      <button onClick={handleClick}>Click Here</button>
       <InputComponent />
+      <button onClick={handleClick}>Click Here</button>
     </>
   );
 }
