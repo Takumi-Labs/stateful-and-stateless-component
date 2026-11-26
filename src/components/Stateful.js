@@ -1,3 +1,3 @@
-function Stateful() {
-  return <h1>Hello World!</h1>;
-}
+function Stateful() {}
+
+export default Stateful;
