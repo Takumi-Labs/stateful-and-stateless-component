@@ -1,10 +1,7 @@
-function Stateful() {
-  const [word, setWord] = React.useState("Hello");
-
+function Stateful(props) {
   return (
     <div>
-      <h1>A state value: {word} </h1>
-      <h2>A state value: {setWord} </h2>
+      <h1> {props.message} </h1>
     </div>
   );
 }
